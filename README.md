@@ -1,9 +1,13 @@
-<!-- Lines 1 to 3 are for HR: what this is, why it matters, what it shows. Delete this comment. -->
 # Project name
+
+`Status: In progress` · `Last updated: Month YYYY` · `TLP:CLEAR`
 
 **One sentence: what this project is.** One sentence: the problem it solves and who it is for.
 
-<!-- Optional: status line, e.g. "Status: v1.0 released" -->
+## Key findings
+
+For analysis projects: 3 to 5 key judgments, each with a confidence level (high, moderate, low). A reader should be able to stop here and still get the main message.
+For tools: what the tool does and what it gives you, in 3 bullet points.
 
 ## The problem
 
@@ -11,20 +15,24 @@ What is broken or hard today, and why it matters. Use numbers and cite sources w
 
 ## My approach
 
-How the project solves the problem, and the key decisions behind it. Explain the "why", not only the "what".
+How the project solves the problem and the key decisions behind it. For analysis projects: the intelligence requirements, sources, and analytic techniques used (for example ACH, Diamond Model, ATT&CK). Explain the "why", not only the "what".
 
-## How to run it / how to read it
+## How to read it / how to run it
 
-For tools: requirements, install steps, and one command that works on the sample data.
 For documents: where to start and how the files are organized.
+For tools: requirements, install steps, and one command that works on the sample data.
 
 ## Example output
 
-A screenshot or short excerpt of real output from the sample data.
+A short excerpt or screenshot of the result.
 
 ## Limitations
 
-What this project does not do, and where its results should not be trusted.
+What this project does not do, where its results should not be trusted, and what information was not available.
+
+## How I used AI
+
+One or two sentences: what AI helped with (for example drafting code or checking sources), and what I designed, verified and wrote myself.
 
 ## What I learned
 
@@ -36,6 +44,6 @@ Public sources used, and any existing projects this builds on or differs from.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Code is released under the [MIT License](LICENSE). Written analysis is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 All data in this repository is synthetic or from public sources. Nothing comes from an employer or client environment.
